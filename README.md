@@ -1,4 +1,4 @@
-# Affan Habib
+# Hi, I'm Affan Habib 👋
 
 **Senior Frontend Developer | Full Stack Engineer**  
 📧 affan.habib44@gmail.com  
@@ -7,61 +7,72 @@
 
 ---
 
-## About Me
-I'm a **Senior Frontend Developer** with **4+ years of experience** specializing in **React.js**, **TypeScript**, and **JavaScript**. Passionate about creating dynamic and interactive web applications with clean, scalable code. Proficient in **Node.js**, **Python**, and **MongoDB**, and always striving to build high-performance user interfaces. A proven leader, I thrive in collaborative environments and excel at turning complex requirements into functional, beautiful applications.
+## 🚀 About Me
+I'm a **Senior Frontend Developer** with **5+ years of professional experience** specializing in **React.js**, **TypeScript**, and **JavaScript**.  
+I’m passionate about building **scalable, high-performance web applications** with clean code.  
+
+- 🔹 Strong in **Next.js, React, TypeScript, and ShadCN UI**  
+- 🔹 Experienced with **Node.js, Laravel, Python, real-time systems, and AI chatbots**  
+- 🔹 Interested in **AI, Software Architecture, and Cloud-native systems**
 
 ---
 
-## Experience
+## 💼 Experience
 
-### **Sr. Software Engineer**  
-**Bacbon Ltd.** | *11/2023 - Present*  
-- Developed **Your Epub**: A complete frontend solution for an e-publication builder/reader including features like flipbooks, MCQs, rich text editing, text-to-speech, and more.  
-- Led the frontend of **Edupack LMS**, a scalable SaaS learning management system.  
-- Built the **Checkme Platform**, an AI-powered English learning tool.  
-- Implemented **Professional Learning Community**: real-time chat, group management, and admin controls.
+### 🚀 Software Engineer | Automatrix Services Ltd.  
+*Aug 2024 – Present*  
+- Building a **real-time multi-channel social media management platform**.  
+- Developed with **Next.js (TypeScript)** and **ShadCN UI** for modern, accessible design.  
+- Integrated **Laravel APIs** with WebSockets for real-time updates.  
+- Features: multi-channel posting, live feeds, analytics dashboards.  
 
-### **Software Engineer**  
-**Gononet Online Solutions** | *03/2023 - 10/2023*  
-- Developed systems for **Gorillamove** for seamless order processing and tracking.  
-- Built **Delivery Rider App**: Integrated maps, navigation, and real-time delivery tracking.  
-- Frontend development for **Gonojobs**, a job search platform including search/filtering and performance optimization.
+### 💡 Sr. Software Engineer | Bacbon Ltd.  
+*Nov 2023 – Jul 2024*  
+- **Your Epub**: Interactive e-publication builder/reader with flipbooks, MCQs, TTS, etc.  
+- **Edupack LMS**: SaaS LMS platform (scalable, modular).  
+- **Checkme Platform**: AI-powered English learning tool.  
+- **Professional Learning Community**: Real-time chat, group management, admin tools.  
 
-### **Junior Software Engineer**  
-**Ethics Advance Technology Ltd.** | *05/2020 - 02/2023*  
-- Contributed to **Banbeis EMIS**, a database for educational surveys and teacher training.  
-- Developed the billing module for the **Hospital Management System**, streamlining patient billing processes.
+### 🛠 Software Engineer | Gononet Online Solutions  
+*Mar 2023 – Oct 2023*  
+- **Gorillamove**: Order processing + tracking system.  
+- **Delivery Rider App**: Maps, navigation, real-time delivery tracking.  
+- **Gonojobs**: Job search platform with advanced filtering & performance optimization.  
+
+### 👨‍💻 Junior Software Engineer | Ethics Advance Technology Ltd.  
+*May 2020 – Feb 2023*  
+- **Banbeis EMIS**: Database for educational surveys & teacher training.  
+- **Hospital Management System**: Billing module for patient workflows.  
 
 ---
 
-## Education
-
-**Bachelor's Degree**  
-Dhaka University
+## 🎓 Education
+**Bachelor's Degree** – Dhaka University  
 
 ---
 
-## Skills & Technologies
+## 🛠 Skills & Technologies
 
-- **Frontend**: React, React Native, Next.js, Typescript, JavaScript, Three.js  
-- **Backend**: Node.js, Express.js, Python  
+- **Frontend**: React, React Native, Next.js, Typescript, JavaScript, ShadCN, Three.js  
+- **Backend**: Node.js, Express.js, Python, Laravel  
+- **AI & Chatbots**: Experience with AI chatbot development  
 - **Databases**: MongoDB, PostgreSQL, MySQL  
 - **Dev Tools**: Git, Jira, Firebase, Socket.IO, GSAP  
 - **Design**: Figma, Adobe Suite  
-- **Others**: AI & Machine Learning, Cloud Computing, DevOps & CI/CD
+- **Others**: Cloud Computing, DevOps & CI/CD  
 
 ---
 
-## Languages
+## 🌐 Languages
 - **English**: 80/100  
-- **Bangla**: 80/100
+- **Bangla**: 80/100  
 
 ---
 
-## Interests
-- Software Architecture | Artificial Intelligence & Machine Learning | Cloud Computing | DevOps & CI/CD  
-- Chess
+## 🎯 Interests
+- Software Architecture | AI & Machine Learning | Cloud Computing | DevOps  
+- ♟️ Chess  
 
 ---
 
-Let's build something amazing together! 🚀
+✨ *“Let’s build something amazing together!”* 🚀
