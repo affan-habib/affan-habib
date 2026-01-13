@@ -19,7 +19,7 @@ I’m passionate about building **scalable, high-performance web applications** 
 
 ## 💼 Experience
 
-### 🚀 Software Engineer | Automatrix Services Ltd.  
+### 🚀Sr. Software Engineer | Automatrix Services Ltd.  
 *Aug 2024 – Present*  
 - Building a **real-time multi-channel social media management platform**.  
 - Developed with **Next.js (TypeScript)** and **ShadCN UI** for modern, accessible design.  
