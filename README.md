@@ -96,7 +96,7 @@ I'm a **Senior Frontend Developer** with **5+ years of professional experience**
         <img src="https://github-readme-stats.vercel.app/api?username=affan-habib&show_icons=true&theme=tokyonight&hide_border=true" alt="Affan's GitHub Stats" width="400" />
       </td>
       <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=affan-habib&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="350" />
+        <img src="https://github-readme-stats.vercel.app/api/top-langs?username=affan-habib&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="350" />
       </td>
     </tr>
   </table>
