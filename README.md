@@ -22,8 +22,8 @@
 I'm a **Senior Frontend Developer** with **5+ years of professional experience** specializing in React.js, TypeScript, and JavaScript. I’m passionate about software architecture, real-time interactive systems, and crafting responsive, pixel-perfect user interfaces that deliver exceptional user experiences.
 
 - 🔹 **Expertise**: Next.js, React, TypeScript, and TailwindCSS / ShadCN UI.
-- 🔹 **Backend & Integrations**: Node.js, Laravel, Python, WebSockets, and AI Chatbots.
-- 🔹 **Interests**: Software Architecture, Cloud-Native Systems, AI/ML, and Devops.
+- 🔹 **Backend & Integrations**: Python (FastAPI), Node.js, WebSockets, GCP, and AI Chatbots.
+- 🔹 **Interests**: Software Architecture, Cloud-Native Systems, AI/ML, and DevOps.
 
 ---
 
@@ -39,11 +39,10 @@ I'm a **Senior Frontend Developer** with **5+ years of professional experience**
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 ### ⚙️ Backend & Orchestration
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
 ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&logoColor=white)
 
 ### 🗄️ Databases & Storage
@@ -53,6 +52,7 @@ I'm a **Senior Frontend Developer** with **5+ years of professional experience**
 ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
 
 ### 🔧 Tools, Cloud & Design
+![GCP](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
@@ -66,7 +66,7 @@ I'm a **Senior Frontend Developer** with **5+ years of professional experience**
 *Aug 2024 – Present*
 - Building a **real-time multi-channel social media management platform** using **Next.js (TypeScript)** and **ShadCN UI**.
 - Scaling frontends with dynamic real-time feeds, interactive analytics dashboards, and unified multi-channel publishing capabilities.
-- Integrated **Laravel APIs** with WebSockets to facilitate instantaneous UI reactivity and push notifications.
+- Integrated **Python FastAPI** APIs with **GCP** services and WebSockets to facilitate instantaneous UI reactivity and push notifications.
 
 ### 💡 **Senior Software Engineer** | Bacbon Ltd.
 *Nov 2023 – Jul 2024*
