@@ -54,16 +54,9 @@ I am a **Senior Full-Stack Software Engineer** with over 5 years of professional
 ## 📈 GitHub Analytics
 
 <div align="center">
-  <table border="0">
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=affan-habib&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Affan's GitHub Stats" width="400" />
-      </td>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs?username=affan-habib&layout=compact&theme=tokyonight&hide_border=true&exclude_langs=C,Makefile" alt="Top Languages" width="350" />
-      </td>
-    </tr>
-  </table>
+  <p>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=affan-habib&layout=compact&theme=tokyonight&hide_border=true&exclude_langs=C,Makefile" alt="Top Languages" width="400" />
+  </p>
   
   <a href="https://git.io/streak-stats" target="_blank"><img src="https://github-readme-streak-stats.herokuapp.com/?user=affan-habib&theme=tokyonight&hide_border=true" alt="GitHub Streak" /></a>
 </div>
