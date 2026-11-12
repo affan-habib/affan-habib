@@ -1,74 +1,34 @@
-<div align="center">
+# Affan Habib
 
-  # Hi, I'm Affan Habib 👋
-  
-  ### 🚀 Senior Frontend Developer | Full-Stack Software Engineer
-  
-  <a href="https://www.linkedin.com/in/affanhabib/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/affan_js_dev" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
-  <a href="mailto:affan.habib44@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+**Full Stack Engineer · TypeScript, React/Next.js, Node.js, Python · AI-powered SaaS**
 
-  ---
+Dhaka, Bangladesh (UTC+6) · Open to remote and on-site roles
 
-  *✨ “Building scalable, high-performance web applications with clean, robust architecture.” ✨*
+I build AI-powered SaaS products end to end, from the database and APIs to the interface people use every day. 6+ years of experience. I own features from architecture to release and back them with automated tests and CI/CD.
 
-</div>
+## What I'm building now
 
----
+- **Omnitrix**: an omnichannel messaging and AI CRM platform. WhatsApp, Messenger, Instagram and web chat in one realtime inbox, with AI chatbots that answer from a business's own knowledge base.
+- **An AI Business Intelligence platform**: ask a question about your data in plain English and get charts, insights and a shareable report.
 
-## 💻 About Me
+Most of my day-to-day work lives in private company repositories, so the public repos here are side projects.
 
-I am a **Senior Full-Stack Software Engineer** with over 5 years of professional experience specializing in modern web architectures, real-time interactive systems, and resilient backend integrations. I focus on bridging high-performance frontend interfaces with scalable backend microservices and cloud infrastructure.
+## Side projects
 
-- ⚡ **Core Stack**: TypeScript, React, Next.js, Node.js, and Python (FastAPI).
-- 🏗️ **Architecture**: Real-time event-driven systems, WebSockets, multi-tenant SaaS platforms, and background worker queues (Redis/BullMQ).
-- ☁️ **Infrastructure & Tooling**: Docker, Linux environments, GCP, CI/CD pipelines, and Cloud-Native deployments.
+| Project | What it is | Live |
+| --- | --- | --- |
+| [talent-tuner](https://github.com/affan-habib/talent-tuner) | AI resume builder with drag-and-drop sections (React, Redux Toolkit, Firebase, Gemini) | [Open](https://talent-tuner.vercel.app/) |
+| [image-compressor](https://github.com/affan-habib/image-compressor) | Compress images in bulk, right in the browser | [Open](https://tinyimages.vercel.app/) |
+| [team-pulse](https://github.com/affan-habib/team-pulse) | Live quizzes, feedback and mood check-ins for teams (React, Firebase) | [Open](https://team-pulse-coral.vercel.app) |
+| [laravel-react-realtime-chat](https://github.com/affan-habib/laravel-react-realtime-chat) | Realtime chat with Laravel Reverb and React | |
 
----
+## Stack
 
-## 🛠️ Technical Expertise
+- **Frontend:** React, Next.js, React Native, TypeScript, Tailwind CSS, Redux Toolkit, Zustand, Three.js, GSAP, D3
+- **Backend & data:** Node.js, Express, Python, FastAPI, PostgreSQL, Prisma, Supabase, Redis, BullMQ, Socket.IO
+- **AI:** LangGraph, LangChain, RAG, AI agents, OpenAI and Gemini APIs
+- **Testing & DevOps:** Jest, Vitest, Cypress, Playwright, pytest, Docker, GitHub Actions, GCP
 
-### 🌐 Frontend & User Experience
-![TypeScript](https://img.shields.io/badge/typescript-%23007acc.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+## Contact
 
-### ⚙️ Backend, Queues & APIs
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-
-### 🗄️ Databases & Infrastructure
-![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-## 📈 GitHub Analytics
-
-<div align="center">
-  <p>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=affan-habib&layout=compact&theme=tokyonight&hide_border=true&exclude_langs=C,Makefile" alt="Top Languages" width="400" />
-  </p>
-  
-  <a href="https://git.io/streak-stats" target="_blank"><img src="https://github-readme-streak-stats.herokuapp.com/?user=affan-habib&theme=tokyonight&hide_border=true" alt="GitHub Streak" /></a>
-</div>
-
----
-
-## 🌐 Languages & Interests
-- 🗣️ **English & Bangla** (Professional Proficiency)
-- ♟️ **Interests**: Chess, Distributed Systems Architecture, Cloud-Native Scaling, and DevOps.
-
----
-
-<div align="center">
-  <h3>✨ Let's connect and build something extraordinary together! 🚀</h3>
-</div>
+[LinkedIn](https://www.linkedin.com/in/affanhabib/) · [affan.habib44@gmail.com](mailto:affan.habib44@gmail.com)
