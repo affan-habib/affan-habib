@@ -22,4 +22,4 @@ Most of my day-to-day work lives in private company repositories.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/affanhabib/) · [affan.habib44@gmail.com](mailto:affanhabib.dev@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/affanhabib/) · [affanhabib.dev@gmail.com](mailto:affanhabib.dev@gmail.com)
